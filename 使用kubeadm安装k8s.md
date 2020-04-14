@@ -128,4 +128,4 @@ wget https://raw.githubusercontent.com/kubernetes/dashboard/master/aio/deploy/re
 
 ![image-20200323211923269](https://github.com/wuzk/k8s/blob/master/image-20200324091811305.png)
 
-![image-20200323211952699](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20200323211952699.png)
+![image-20200323211952699](https://github.com/wuzk/k8s/blob/master/image-20200324091911274.png)
